@@ -1,6 +1,6 @@
 charset,UTF-8
 file,descript.txt99c242dcdaa42b17421b81a30c2e3198size=788date=2012-12-21T00:00:00
-file,ghost_speaker.dlle6064af534759fe3668237122c6c065fsize=961536date=2012-12-21T00:00:00
-file,ghost_speaker_worker.exe5f71ad22a050f79731ad5d9ba7179a7bsize=4296704date=2012-12-21T00:00:00
+file,ghost_speaker.dllaf1835499918cc1a3f5f44bc570238dcsize=966144date=2012-12-21T00:00:00
+file,ghost_speaker_worker.exe9d4f00e327cec45bd671f6a5b1625778size=4334080date=2012-12-21T00:00:00
 file,install.txt5bafcf40f649f93a7d5a4dca954165f0size=73date=2012-12-21T00:00:00
 file,readme.txt6434df373abd621cfa98bbc2e6ff8bb6size=4264date=2012-12-21T00:00:00
