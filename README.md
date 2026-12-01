@@ -53,12 +53,6 @@ https://github.com/apxxxxxxe/GhostSpeaker/assets/39634779/3de99b5d-5f54-4d77-83b
 
 エンジンの準備が完了し次第、ゴーストの台詞が読み上げられるようになります。
 
-## インストール方法
-ゴーストのインストールと同様に、本プラグインのnarファイルを起動中のゴーストにドラッグ＆ドロップしてください。  
-
-## ダウンロード
-[![GhostSpeaker.nar](https://img.shields.io/github/v/release/apxxxxxxe/GhostSpeaker?color=%238a4e4e&label=GhostSpeaker.nar&logo=github)](https://github.com/apxxxxxxe/GhostSpeaker/releases/latest/download/GhostSpeaker.nar) 
-
 ## 設定項目
 
 ### 音量調整(共通)
@@ -118,4 +112,10 @@ https://github.com/apxxxxxxe/GhostSpeaker/assets/39634779/3de99b5d-5f54-4d77-83b
 
 ## 更新履歴
 各バージョンの更新内容は[こちら](https://github.com/apxxxxxxe/GhostSpeaker/releases)からご確認ください。
+
+## インストール方法
+ゴーストのインストールと同様に、本プラグインのnarファイルを起動中のゴーストにドラッグ＆ドロップしてください。  
+
+## ダウンロード
+[![GhostSpeaker.nar](https://img.shields.io/github/v/release/apxxxxxxe/GhostSpeaker?color=%238a4e4e&label=GhostSpeaker.nar&logo=github)](https://github.com/apxxxxxxe/GhostSpeaker/releases/latest/download/GhostSpeaker.nar) 
 
